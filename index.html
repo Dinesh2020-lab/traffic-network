@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Network Traffic Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js for charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Cytoscape.js for network graph -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.23.0/cytoscape.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌐 Network Traffic Visualizer (Simulation)</h1>
+  </header>
+
+  <main>
+    <!-- Dashboard cards -->
+    <section class="dashboard">
+      <div class="card">
+        <h2>Protocol Distribution</h2>
+        <canvas id="protocolChart"></canvas>
+      </div>
+
+      <div class="card">
+        <h2>Traffic Over Time</h2>
+        <canvas id="trafficChart"></canvas>
+      </div>
+
+      <div class="card">
+        <h2>Top Talkers</h2>
+        <canvas id="topTalkersChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Network Graph -->
+    <section class="network">
+      <h2>Device Communication Graph</h2>
+      <div id="cy"></div>
+    </section>
+
+    <!-- Packet Logs -->
+    <section class="logs">
+      <h2>Packet Logs</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Source IP</th>
+            <th>Destination IP</th>
+            <th>Protocol</th>
+            <th>Size (bytes)</th>
+          </tr>
+        </thead>
+        <tbody id="packetTable">
+          <!-- Data will be injected by JS -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Alerts -->
+    <section class="alerts">
+      <h2>Alerts</h2>
+      <ul id="alertList">
+        <!-- Alerts added by JS -->
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

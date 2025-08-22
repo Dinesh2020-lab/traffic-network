@@ -1,0 +1,140 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Dark Theme */
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #1e1e1e;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 2px solid #00c3ff;
+}
+
+header h1 {
+  color: #00c3ff;
+  font-size: 1.8rem;
+}
+
+/* Main Layout */
+main {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* Dashboard Section */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 195, 255, 0.2);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #00c3ff;
+  text-align: center;
+}
+
+canvas {
+  width: 100% !important;
+  height: 250px !important;
+}
+
+/* Network Graph */
+.network {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+#cy {
+  width: 100%;
+  height: 400px;
+  background: #0d0d0d;
+  border: 1px solid #333;
+  border-radius: 10px;
+}
+
+/* Logs Section */
+.logs {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.logs table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.logs th, .logs td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+.logs th {
+  background: #00c3ff;
+  color: #000;
+}
+
+/* Alerts Section */
+.alerts {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.alerts h2 {
+  color: #ff5555;
+  margin-bottom: 10px;
+}
+
+#alertList {
+  list-style: none;
+}
+
+#alertList li {
+  background: #ff5555;
+  color: #fff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 6px rgba(255, 85, 85, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.4rem;
+  }
+  .card h2 {
+    font-size: 1rem;
+  }
+  #cy {
+    height: 300px;
+  }
+}
